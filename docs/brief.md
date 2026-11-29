@@ -1,6 +1,6 @@
 # Ore & Steel Radar brief, 2026-11-29
 
-4658 headlines scanned, 4163 relevant signals (2026-11-23 to 2026-11-29).
+4763 headlines scanned, 4253 relevant signals (2026-11-23 to 2026-11-29).
 
 ## Governance & Strategy
 - **[9/10] Ampcontrol to broaden electrical solutions offering in Australia with POWINS acquisition** Keyword match only; open the source to judge the effect on us. ([International Mining](https://im-mining.com/2026/11/27/ampcontrol-to-broaden-electrical-solutions-offering-in-australia-with-powins-acquisition/))
@@ -28,4 +28,4 @@
 - **[7/10] Seamless Pipes and Tubes - Global Strategic Business Report: Capture $88.1 Billion in Growth by 2030 as ArcelorMittal, JFE Steel, Nippon Steel and TPCO Disrupt Global Supply** Market and policy shifts (tariffs, CBAM, demand) shape where we sell and invest. *Action:* Review impact on our sales plan and export markets. ([Yahoo! Finance: MT NUE STLD CLF CMC News](https://finance.yahoo.com/energy/articles/seamless-pipes-tubes-global-strategic-144100146.html?.tsrc=rss))
 - **[7/10] IRH agrees to acquire Kenmare Resources for $461m** Keyword match only; open the source to judge the effect on us. ([Mining Technology](https://www.mining-technology.com/news/irh-to-acquire-kenmare-resources-461m/))
 - **[7/10] Freightos cuts Q3 losses as revenue reaches $7.8 million** Keyword match only; open the source to judge the effect on us. ([Container News](https://container-news.com/freightos-cuts-q3-losses-as-revenue-reaches-7-8-million/))
-- **[5/10] European shares rise on tech, miners strength; head for weekly gains despite US tariff proposals** Market and policy shifts (tariffs, CBAM, demand) shape where we sell and invest. *Action:* Review impact on our sales plan and export markets. ([companies-markets](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-rise-tech-miners-strength-head-weekly-gains-despite-us-tariff-proposals))
+- **[5/10] Japan targets 2 mnt/year high-grade steel scrap processing capacity by 2030 - BigMint** EAF and meltshop investments by peers shift regional steel capacity; review our positioning. *Action:* Check meltshop cost and charge-mix impact with operations. ([BigMint](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlJJc3R4T2pOWWlLeHUzb2NjQzlCLVVuTUNOVmduNXl2ZUt0Z043NWcxUkdncGVHOG1BZlJlMDgtUEsyTFplbXJzS1RrdDQ3Sm5rRHplaWxSazlWNFdjU2RMRldDcWI4LTNpWklDMlFZSDNuaUNmQzRLOFoxR2hzY1NWcXowOFJXU3BSVFpBTVIwc1RMRDBEUkx2WTZKdUhqUUNzaFVNbFB3QWtndmdjUENWWUdDR0dFRVZLSTdn?oc=5))

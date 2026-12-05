@@ -614,6 +614,64 @@ site_watch:
   - abc.net.au
   - globaltimes.cn
   - yicaiglobal.com
+  # competitor and supplier websites (5 Dec 2026)
+  - vale.com
+  - riotinto.com
+  - bhp.com
+  - fmgl.com.au
+  - championiron.com
+  - lkab.com
+  - ferrexpo.com
+  - metinvestholding.com
+  - nmdc.co.in
+  - kioclltd.in
+  - clevelandcliffs.com
+  - arcelormittal.com
+  - nucor.com
+  - steeldynamics.com
+  - ussteel.com
+  - nipponsteel.com
+  - jfe-steel.co.jp
+  - posco.co.kr
+  - hyundai-steel.com
+  - baosteel.com
+  - tatasteel.com
+  - jsw.in
+  - sail.co.in
+  - jindalsteel.com
+  - amns.in
+  - thyssenkrupp-steel.com
+  - ssab.com
+  - voestalpine.com
+  - salzgitter-ag.com
+  - ternium.com
+  - gerdau.com
+  - csn.com.br
+  - emsteel.com
+  - sabic.com
+  - qatarsteel.com.qa
+  - jindalshadeed.com
+  - ezzsteel.com
+  - maaden.com.sa
+  - erdemir.com.tr
+  - habas.com.tr
+  - metalloinvest.com
+  - severstal.com
+  - nlmk.com
+  - evraz.com
+  - stegra.com
+  - hybritdevelopment.se
+  - bostonmetal.com
+  - electra.earth
+  - energiron.com
+  # social and blog posts that Google News indexes (public headlines only, no logins)
+  - x.com
+  - twitter.com
+  - linkedin.com
+  - youtube.com
+  - reddit.com
+  - medium.com
+  - substack.com
 
 # Source credibility, used to verify each signal. Anything not listed is tier 3.
 source_tiers:
